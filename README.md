@@ -7,7 +7,7 @@ General, project-agnostic skills for building a baseline CV, evaluating a job
 posting, and producing tailored application documents. The skills are designed
 for agent CLIs that can read repository instructions and work with files.
 
-**Status: release 0.1.0.** Three skills, the shared rule set, and fictional
+**Status: release 0.2.0.** Three skills, the shared rule set, and fictional
 worked examples are included. The public architecture and scope are described in
 [`docs/architecture.md`](docs/architecture.md).
 
